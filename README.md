@@ -1,5 +1,7 @@
 # HighEnergyEvents
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25068897.svg)](https://doi.org/10.5281/zenodo.25068897)
+
 HighEnergyEvents models the deposits of high-energy events on a gridded
 surface:
 
@@ -102,6 +104,11 @@ python case_studies/thailand_preservation/run_thailand.py
   period, shelf depth, roughness, sediment source). Run ensembles over
   their likely ranges and compare the field data with the spread, not with
   one run.
+
+## Citation
+
+Cite the software with its Zenodo DOI: [10.5281/zenodo.25068897](https://doi.org/10.5281/zenodo.25068897)
+(all versions; version 1.0.0 is [10.5281/zenodo.25068898](https://doi.org/10.5281/zenodo.25068898)).
 
 ## Licence
 
