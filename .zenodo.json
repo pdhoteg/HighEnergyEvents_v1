@@ -5,7 +5,7 @@
     {
       "name": "Dhote, Prashant",
       "orcid": "0000-0001-8434-6225",
-      "affiliation": "Reservoir Management Team, Corporate Planning Group, Kuwait Oil Company, Ahmadi, Kuwait"
+      "affiliation": "Kuwait Oil Company, Ahmadi, Kuwait"
     }
   ],
   "description": "HighEnergyEvents models the deposits of tsunamis, storm surges and inland floods on a gridded surface (coastal sand sheets, flood erosion and fan deposits), with inverse tools (boulder transport, sand-sheet flow speed, fine-grain reach, Manning flow), a preservation tool and ensemble and calibration tools.",
