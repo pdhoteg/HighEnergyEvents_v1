@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "From deposit to flow: a process-based module for forward and inverse reconstruction of tsunami, storm and inland high-energy flood deposits"
+authors:
+  - family-names: Dhote
+    given-names: Prashant
+    orcid: "https://orcid.org/0000-0001-8434-6225"
+    affiliation: "Reservoir Management Team, Corporate Planning Group, Kuwait Oil Company, Ahmadi, Kuwait"
+version: 1.0.0
+date-released: 2026-12-10
+doi: 10.5281/zenodo.25068897
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25068897
+    description: "All versions"
+  - type: doi
+    value: 10.5281/zenodo.25068898
+    description: "Version 1.0.0"
+repository-code: "https://github.com/pdhoteg/HighEnergyEvents_v1"
+license: GPL-3.0-or-later
+keywords:
+  - tsunami deposit
+  - boulder transport
+  - outburst flood
+  - inverse modelling
+  - stratigraphic forward modelling
+  - preservation potential
