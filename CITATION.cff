@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
-title: "From deposit to flow: a process-based module for forward and inverse reconstruction of tsunami, storm and inland high-energy flood deposits"
+title: "From deposit to flow: a process-based module for forward and inverse reconstruction of tsunami, storm and inland high-energy flood deposits in SedArch v2027"
 authors:
   - family-names: Dhote
     given-names: Prashant
     orcid: "https://orcid.org/0000-0001-8434-6225"
     affiliation: "Kuwait Oil Company, Ahmadi, Kuwait"
-version: 1.0.1
+version: 1.0.2
 date-released: 2026-12-10
 doi: 10.5281/zenodo.25068897
 identifiers:
