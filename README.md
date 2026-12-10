@@ -108,7 +108,7 @@ python case_studies/thailand_preservation/run_thailand.py
 ## Citation
 
 Cite the software with its Zenodo DOI: [10.5281/zenodo.25068897](https://doi.org/10.5281/zenodo.25068897)
-(all versions; version 1.0.2 is [10.5281/zenodo.25069193](https://doi.org/10.5281/zenodo.25069193)).
+(all versions; version 1.0.3 is [10.5281/zenodo.25070176](https://doi.org/10.5281/zenodo.25070176)).
 
 ## Licence
 

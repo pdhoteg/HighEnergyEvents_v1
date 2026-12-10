@@ -16,11 +16,11 @@ authors:
     affiliation: "Kuwait Oil Company, Ahmadi, Kuwait"
 version: 1.0.3
 date-released: 2026-12-10
-doi: 10.5281/zenodo.25069193
+doi: 10.5281/zenodo.25070176
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.25069193
-    description: "Version 1.0.2"
+    value: 10.5281/zenodo.25070176
+    description: "Version 1.0.3"
   - type: doi
     value: 10.5281/zenodo.25068897
     description: "All versions (concept DOI)"
