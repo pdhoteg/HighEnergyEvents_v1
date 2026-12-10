@@ -12,4 +12,4 @@ Run (from the `HighEnergyEvents_v1` folder):
 python -m highenergy examples/64_storm_washover_reworking/run.toml
 ```
 
-The result is written to `examples/64_storm_washover_reworking/output/result.gridb`; open it in the GUI viewer. `python examples/check_examples.py 64_storm_washover_reworking` prints the measures to compare with the analog.
+The result is written to `examples/64_storm_washover_reworking/output/result.gridb`. Compare the log and the event maps in the result (`HEE_DEPOSIT`, `HEE_EROSION`, `HEE_FLOW_DEPTH`, `HEE_SPEED`; file format in `docs/USER_GUIDE.md`) with the values under **What to check**.

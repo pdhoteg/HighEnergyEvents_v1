@@ -12,4 +12,4 @@ Run (from the `HighEnergyEvents_v1` folder):
 python -m highenergy --ensemble examples/65_tsunami_sensitivity_ensemble/ensemble.toml
 ```
 
-The members are written to `examples/65_tsunami_sensitivity_ensemble/output/ensemble/` (`members.csv`, `sensitivity.csv`). `python examples/check_examples.py 65_tsunami_sensitivity_ensemble` prints the measures to compare with the analog.
+The members are written to `examples/65_tsunami_sensitivity_ensemble/output/ensemble/` (`members.csv`, `sensitivity.csv`). Compare `sensitivity.csv` with the values under **What to check**.
