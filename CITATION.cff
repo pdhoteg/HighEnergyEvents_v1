@@ -1,7 +1,14 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+message: "If you use this software, please cite it using the metadata below."
 type: software
-title: "From deposit to flow: a process-based module for forward and inverse reconstruction of tsunami, storm and inland high-energy flood deposits in SedArch v2027"
+title: "HighEnergyEvents"
+abstract: >-
+  HighEnergyEvents models the deposits of tsunamis, storm surges and inland
+  floods on a gridded surface (coastal sand sheets, flood erosion and fan
+  deposits), with inverse tools (boulder transport, sand-sheet flow speed,
+  fine-grain reach, Manning flow), a preservation tool and ensemble and
+  calibration tools. It is the stand-alone release of the high-energy event
+  module of SedArch v2027.
 authors:
   - family-names: Dhote
     given-names: Prashant
@@ -9,11 +16,14 @@ authors:
     affiliation: "Kuwait Oil Company, Ahmadi, Kuwait"
 version: 1.0.2
 date-released: 2026-12-10
-doi: 10.5281/zenodo.25068897
+doi: 10.5281/zenodo.25069193
 identifiers:
   - type: doi
+    value: 10.5281/zenodo.25069193
+    description: "Version 1.0.2"
+  - type: doi
     value: 10.5281/zenodo.25068897
-    description: "All versions"
+    description: "All versions (concept DOI)"
 repository-code: "https://github.com/pdhoteg/HighEnergyEvents_v1"
 license: GPL-3.0-or-later
 keywords:
@@ -23,3 +33,12 @@ keywords:
   - inverse modelling
   - stratigraphic forward modelling
   - preservation potential
+references:
+  - type: article
+    authors:
+      - family-names: Dhote
+        given-names: Prashant
+    title: "SedArch v2027: simulating basin evolution and syn-tectonic sedimentary architecture with an open-source, process-based, mass-conserving stratigraphic forward model"
+    journal: "EarthArXiv"
+    year: 2026
+    doi: 10.31223/X5V531
